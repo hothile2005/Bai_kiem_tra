@@ -28,7 +28,7 @@
                 PayPal
             </label>
 
-            <button class="btn btn-primary" type="submit" id="submit" name="submit ">Thanh toán</button>
+            <button type="submit" id="submit" name="submit ">Thanh toán</button>
         </form>
     </div>
 </body>
